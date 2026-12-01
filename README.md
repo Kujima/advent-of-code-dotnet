@@ -9,6 +9,13 @@ A .NET 10 application to run Advent of Code solutions by year/day.
 - `src/AdventOfCode.Runner`: console executable (argument parsing, input loading, execution)
 - `tests/AdventOfCode.Tests`: unit tests (xUnit + FluentAssertions)
 
+## Progress
+
+### 2026
+- [x] Day 01
+- [ ] Day 02
+
+
 ## Prerequisites
 
 - .NET 10 SDK
