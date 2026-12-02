@@ -13,7 +13,8 @@ A .NET 10 application to run Advent of Code solutions by year/day.
 
 ### 2026
 - [x] Day 01
-- [ ] Day 02
+- [x] Day 02
+- [ ] Day 03
 
 
 ## Prerequisites
