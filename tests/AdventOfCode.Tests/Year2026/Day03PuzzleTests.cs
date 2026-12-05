@@ -3,24 +3,109 @@ using FluentAssertions;
 
 namespace AdventOfCode.Tests.Year2026;
 
-public sealed class Day01PuzzleTests
+public sealed class Day03PuzzleTests
 {
     private static readonly string Input = string.Join(Environment.NewLine,
-        [
-            "57","57","55","57","76","78","57","45","43","78","43","76","43","78",
-            "57","45","57","76","43","43","76"
-        ]);
+    [
+        "#...#",
+        ".....",
+        "o??v???y",
+        "??bg?v??",
+        "??b?????",
+        "???",
+    ]);
 
-    private readonly Day01Puzzle _sut = new();
+    private readonly Day03Puzzle _sut = new();
 
-    [Fact]
-    public void SolvePart1_WithProvidedInput_ReturnsExpectedResult()
+    [Theory]
+    [InlineData("""
+                #...#
+                .....
+                .....
+                .....
+                #...#
+                """, "1")]
+    [InlineData("""
+                .#..#
+                .....
+                .....
+                .#..#
+                .....
+                """, "1")]
+    public void SolvePart1_WithProvidedMapContainsOneSquare_ReturnsOneSquare(string input, string expected)
     {
-        var result = _sut.SolvePart1(Input);
+        var result = _sut.SolvePart1(input);
 
-        result.Should().Be("186276");
+        result.Should().Be(expected);
+    }
+    
+    [Theory]
+    [InlineData("""
+                #..#
+                .##.
+                .##.
+                #..#
+                """, "1")]
+    [InlineData("""
+                #...#
+                .....
+                ..#.#
+                .....
+                #.#.#
+                """, "1")]
+    [InlineData("""
+                #...#..
+                .......
+                ..#...#
+                .......
+                #...#..
+                .......
+                ..#...#
+                """, "1")]
+    [InlineData("""
+                .##..
+                .##.#
+                .....
+                #.##.
+                ..##.
+                """, "1")]
+    public void SolvePart1_WithProvidedMapContainsTwoSquare_ReturnsTwoSquare(string input, string expected)
+    {
+        var result = _sut.SolvePart1(input);
+
+        result.Should().Be(expected);
+    }
+    
+    [Theory]
+    [InlineData("""
+                #.#.#
+                .....
+                #.#.#
+                .....
+                #.#.#
+                """, "1")]
+    public void SolvePart1_WithProvidedMapContainsFiveSquare_ReturnsFiveSquare(string input, string expected)
+    {
+        var result = _sut.SolvePart1(input);
+
+        result.Should().Be(expected);
     }
 
+    [Theory]
+    [InlineData("""
+                #####
+                #####
+                #####
+                #####
+                #####
+                """, "1")]
+    public void SolvePart1_WithProvidedMapContainsThirtyquare_ReturnsThirtySquare(string input, string expected)
+    {
+        var result = _sut.SolvePart1(input);
+
+        result.Should().Be(expected);
+    }
+    
     [Fact]
     public void SolvePart2_WithProvidedInput_ReturnsExpectedResult()
     {

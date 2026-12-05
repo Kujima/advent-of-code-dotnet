@@ -3,22 +3,26 @@ using FluentAssertions;
 
 namespace AdventOfCode.Tests.Year2026;
 
-public sealed class Day03PuzzleTests
+public sealed class Day04PuzzleTests
 {
     private static readonly string Input = string.Join(Environment.NewLine,
         [
-            "57","57","55","57","76","78","57","45","43","78","43","76","43","78",
-            "57","45","57","76","43","43","76"
+            "rgbrgbrgbr",
+            "?rv",
+            "o??v???y",
+            "??bg?v??",
+            "??b?????",
+            "???",
         ]);
 
-    private readonly Day03Puzzle _sut = new();
+    private readonly Day04Puzzle _sut = new();
 
     [Fact]
     public void SolvePart1_WithProvidedInput_ReturnsExpectedResult()
     {
         var result = _sut.SolvePart1(Input);
 
-        result.Should().Be("186276");
+        result.Should().Be("16");
     }
 
     [Fact]
