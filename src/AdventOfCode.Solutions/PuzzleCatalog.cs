@@ -13,6 +13,8 @@ public sealed class PuzzleCatalog : IPuzzleCatalog
         Register(new Year2024.Day01Puzzle());
         Register(new Year2026.Day01Puzzle());
         Register(new Year2026.Day02Puzzle());
+        Register(new Year2026.Day03Puzzle());
+        Register(new Year2026.Day04Puzzle());
     }
 
     public bool TryGetPuzzle(int year, int day, out IAdventPuzzle puzzle)
