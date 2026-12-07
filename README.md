@@ -17,6 +17,11 @@ A .NET 10 application to run Advent of Code solutions by year/day.
 - [ ] Day 03
 	- [x] Part 1
 	- [ ] Part 2
+- [ ] Day 04
+- [ ] Day 05
+- [ ] Day 06
+- [ ] Day 07
+- [ ] Day 08
 
 
 ## Prerequisites
